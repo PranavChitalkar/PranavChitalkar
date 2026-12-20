@@ -1,26 +1,178 @@
+ 
 <h1 align="center">Hi 👋, I'm Pranav Chitalkar</h1>
-<h3 align="center">I'm Pranav Chitalkar, a final-year Computer Engineering student at **K.K. Wagh Institute of Engineering Education & Research, Nashik**. I enjoy designing and developing practical software solutions that solve real-world problems. My technical interests include **Java, JavaScript, React, Node.js, Express.js, Django, and database technologies**. Alongside software development, I explore **AI agents, Retrieval-Augmented Generation (RAG), and intelligent application development**. I'm continuously improving my skills in **backend engineering, system design, data structures & algorithms, and cloud technologies**. I enjoy exploring new technologies, building innovative projects, and turning ideas into reliable, scalable applications.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pranavchitalkar&label=Profile%20views&color=0e75b6&style=flat" alt="pranavchitalkar" /> </p>
+<h3 align="center">Computer Engineer | Full-Stack Developer | AI & Backend Engineering</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pranavchitalkar" alt="pranavchitalkar" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 📫 How to reach me **pranavchitalkar11@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/pranav-chitalkar?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/pranav-chitalkar?utm_source=share_via&utm_content=profile&utm_medium=member_android" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/pranavchitalkar2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/pranavchitalkar2" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/pranav_chitalkar/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/pranav_chitalkar/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/PranavChitalkar">
+    <img src="https://komarev.com/ghpvc/?username=PranavChitalkar&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/PranavChitalkar?tab=followers">
+    <img src="https://img.shields.io/github/followers/PranavChitalkar?label=Followers&style=flat-square&color=blue" alt="Followers"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pranavchitalkar&show_icons=true&locale=en&layout=compact" alt="pranavchitalkar" /></p>
+### 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pranavchitalkar&show_icons=true&locale=en" alt="pranavchitalkar" /></p>
+I'm a final-year Computer Engineering student at **K.K. Wagh Institute of Engineering Education & Research, Nashik**.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pranavchitalkar&" alt="pranavchitalkar" /></p>
+I enjoy designing and developing practical software solutions that solve real-world problems. My experience spans full-stack development, backend engineering, database technologies, and AI-powered applications.
+
+- 🔭 Currently building scalable software systems and AI-integrated applications.
+- 🌱 Exploring system design, distributed systems, cloud technologies, and advanced backend engineering.
+- 🤖 Interested in AI agents, RAG pipelines, and intelligent application development.
+- 💡 Always experimenting with new technologies and turning ideas into working products.
+- 📫 Reach me at **[pranavchitalkar11@gmail.com](mailto:pranavchitalkar11@gmail.com)**
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp,c" />
+</p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,spring" />
+</p>
+
+**Databases & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,docker,aws" />
+</p>
+
+**AI & Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <a href="https://gitshine.com/stats/PranavChitalkar">
+    <img src="https://gitshine.com/card/PranavChitalkar?theme=dark" alt="GitHub Analytics" width="100%"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=PranavChitalkar&theme=dark&hide_border=true" alt="GitHub Contribution Streak" width="100%"/>
+</p>
+
+---
+
+### 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://gitshine.com/graph?username=PranavChitalkar&theme=react-dark&hide_border=true" alt="GitHub Contribution Graph" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=PranavChitalkar&theme=github_dark" alt="Productive Time"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PranavChitalkar&theme=github_dark" alt="Repository Languages"/>
+</p>
+
+---
+
+### ⭐ GitHub Achievements & Trophies
+
+<p align="center">
+  <img src="https://gitshine.com/trophy?username=PranavChitalkar&theme=onedark&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies" width="100%"/>
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI Operating System for Teams
+
+A multi-tenant team collaboration platform connecting projects, tasks, meetings, and code activity with AI-powered planning and assistance.
+
+**Tech:** React, TypeScript, Node.js, PostgreSQL, Redis, Socket.IO, LangGraph.
+
+[Explore my repositories](https://github.com/PranavChitalkar?tab=repositories)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛰️ TerraCodec – Satellite Image Compression
+
+A deep learning-based framework for compressing and decompressing high-resolution satellite images while preserving image quality.
+
+**Tech:** Python, Deep Learning, PyTorch, Computer Vision.
+
+[Explore my repositories](https://github.com/PranavChitalkar?tab=repositories)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Aerogix
+
+A healthcare platform connecting doctors and patients with video consultations, prescription management, and AI-assisted healthcare features.
+
+**Tech:** React, TypeScript, Node.js, Express, Firebase, WebRTC.
+
+[View Project](https://github.com/codebybhavesh/Aerogix)
+
+</td>
+<td width="50%" valign="top">
+
+### 📍 CNG Connect
+
+A location-based platform that helps users discover nearby CNG stations through an interactive map interface.
+
+**Tech:** React, Node.js, Express, PostgreSQL, Leaflet, OpenStreetMap.
+
+[Explore my repositories](https://github.com/PranavChitalkar?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/pranav-chitalkar">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/PranavChitalkar">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/pranavchitalkar2">
+    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank" alt="HackerRank"/>
+  </a>
+  <a href="https://leetcode.com/u/pranav_chitalkar/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" alt="LeetCode"/>
+  </a>
+  <a href="mailto:pranavchitalkar11@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my profile! Happy Coding 👨‍💻</b>
+</p>
+
