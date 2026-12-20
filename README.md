@@ -1,4 +1,4 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # Hi 👋, I'm Pranav Chitalkar
 
@@ -6,12 +6,15 @@
 
 Building scalable applications, exploring intelligent systems, and turning ideas into practical software solutions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/pranav-chitalkar/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/PranavChitalkar)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/pranavchitalkar2)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/pranav_chitalkar/)
+\<br/>
 
-</div>
+\<a href="[https://github.com/PranavChitalkar](https://github.com/PranavChitalkar)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="[https://www.linkedin.com/in/pranav-chitalkar/](https://www.linkedin.com/in/pranav-chitalkar/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="[https://leetcode.com/u/pranav_chitalkar/](https://leetcode.com/u/pranav_chitalkar/)">   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/> \</a> \<a href="[https://www.hackerrank.com/profile/pranavchitalkar2](https://www.hackerrank.com/profile/pranavchitalkar2)">   \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" alt="HackerRank"/> \</a>
+
+\<br/>\<br/>
+
+📫 [**pranavchitalkar11@gmail.com**](mailto\:pranavchitalkar11@gmail.com)
+
+\</div>
 
 ---
 
@@ -27,96 +30,100 @@ I enjoy designing and developing practical software solutions, with a focus on f
 - 🗄️ Interested in database systems, system design, and scalable architectures.
 - 🚀 Continuously learning and building projects that solve real-world problems.
 
-📫 **Contact:** [pranavchitalkar11@gmail.com](mailto:pranavchitalkar11@gmail.com)
-
 ---
 
 ## 🛠️ Tech Stack
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp,c" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js,ts,cpp,c](https://skillicons.dev/icons?i=java,python,js,ts,cpp,c)" />
+\</p>
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vue" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vue](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vue)" />
+\</p>
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,spring" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,django,spring](https://skillicons.dev/icons?i=nodejs,express,django,spring)" />
+\</p>
 
 ### Databases & Caching
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,supabase" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,supabase](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,supabase)" />
+\</p>
 
 ### AI & Development Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,aws" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,aws](https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,aws)" />
+\</p>
 
 ### AI Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG-2F6F8F?style=for-the-badge](https://img.shields.io/badge/RAG-2F6F8F?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI_Agents-303030?style=for-the-badge](https://img.shields.io/badge/AI_Agents-303030?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge)" />
+\</p>
 
 ---
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
 ### GitHub Overview
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PranavChitalkar&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PranavChitalkar&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=PranavChitalkar&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=PranavChitalkar\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PranavChitalkar&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=PranavChitalkar\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" />
+
+\<br/>
 
 ### Contribution Streak
 
-<img width="70%" src="https://streak-stats.demolab.com?user=PranavChitalkar&theme=github-dark-blue&hide_border=true" />
+\<img width="70%" src="[https://streak-stats.demolab.com?user=PranavChitalkar&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=PranavChitalkar\&theme=github-dark-blue\&hide_border=true)" />
+
+\<br/>
 
 ### Contribution Activity Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PranavChitalkar&theme=github-compact&hide_border=true&area=true" />
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=PranavChitalkar&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=PranavChitalkar\&theme=github-compact\&hide_border=true\&area=true)" />
+
+\<br/>
 
 ### GitHub Profile Summary
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PranavChitalkar&theme=github_dark" />
+\<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PranavChitalkar&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PranavChitalkar\&theme=github_dark)" />
 
-</div>
+\</div>
 
 ---
 
 ## ⭐ GitHub Achievements
 
-<div align="center">
+\<div align="center">
 
-![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/PranavChitalkar&query=$.public_repos&label=Public%20Repositories&style=for-the-badge&logo=github&color=181717)
+\<img src="[https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/PranavChitalkar&query=$.public_repos&label=Public%20Repositories&style=for-the-badge&logo=github&color=181717](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/PranavChitalkar\&query=$.public_repos\&label=Public%20Repositories\&style=for-the-badge\&logo=github\&color=181717)" alt="Public Repositories"/>
 
-![Total Stars](https://img.shields.io/github/stars/PranavChitalkar?style=for-the-badge&label=Stars%20Received&logo=github&color=yellow)
+\<img src="[https://img.shields.io/github/stars/PranavChitalkar?style=for-the-badge&label=Stars%20Received&logo=github&color=E3B341](https://img.shields.io/github/stars/PranavChitalkar?style=for-the-badge\&label=Stars%20Received\&logo=github\&color=E3B341)" alt="Stars Received"/>
 
-![Pull Shark](https://img.shields.io/badge/Achievement-Pull%20Shark-blue?style=for-the-badge&logo=github)
+\<img src="[https://img.shields.io/badge/GitHub_Achievement-Pull_Shark-238636?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub_Achievement-Pull_Shark-238636?style=for-the-badge\&logo=github\&logoColor=white)" alt="Pull Shark"/>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### Thanks for visiting my profile! 👋
 
-*Always learning. Always building. Always improving.*
+**Always learning. Always building. Always improving.**
 
-</div>
+\</div>
